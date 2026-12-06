@@ -1,4 +1,8 @@
-# Machine learning · Project guide
+![Machine learning — Project directory](./cover.svg)
+
+**[Browse projects](#start-with-a-question) · [Suggested route](#suggested-route) · [Notebook library](https://github.com/Mukilan029/GoogleColab)**
+
+---
 
 A guide to my experiments with classification, computer vision and document retrieval. The code lives in the linked repositories.
 

@@ -1,12 +1,8 @@
 ![Machine learning — Project directory](./cover.svg)
 
-**[Browse projects](#start-with-a-question) · [Suggested route](#suggested-route) · [Notebook library](https://github.com/Mukilan029/GoogleColab)**
+Two of these projects start with the same thing, a hand in front of a webcam. [Air Canvas](https://github.com/Mukilan029/Ai-Air-Canvas-) follows a fingertip across frames. [Fingerspelling](https://github.com/Mukilan029/Real-Time-Sign-Language-Detection) uses the shape of the whole hand to predict a letter.
 
----
-
-A guide to my experiments with classification, computer vision and document retrieval. The code lives in the linked repositories.
-
-## Start with a question
+## Project map
 
 | Question | Project | Method |
 | :--- | :--- | :--- |
@@ -17,6 +13,4 @@ A guide to my experiments with classification, computer vision and document retr
 | How does a model score a short movement sequence? | [Sentinel](https://github.com/Mukilan029/AI-Theft-Detection) | Pose sequences and an LSTM |
 | Which documents can a user search? | [Nexus](https://github.com/Mukilan029/NEXUS-Secure-Enterprise-Knowledge-Retrieval) | Embeddings and metadata filters |
 
-## Suggested route
-
-Start with the Iris decision tree in the notebook collection. Compare it with a nearest-neighbour example, then look at the hand landmarks used in Air Canvas and Fingerspelling. The same input supports two different tasks, drawing a continuous stroke and choosing a discrete letter.
+For the underlying classification exercises, start with the [Iris decision tree](https://github.com/Mukilan029/GoogleColab/blob/main/Iris%20DT%20Classifier.ipynb). The code and datasets for each project are maintained separately.

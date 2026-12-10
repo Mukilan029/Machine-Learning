@@ -14,3 +14,15 @@ Two of these projects start with the same thing, a hand in front of a webcam. [A
 | Which documents can a user search? | [Nexus](https://github.com/Mukilan029/NEXUS-Secure-Enterprise-Knowledge-Retrieval) | Embeddings and metadata filters |
 
 For the underlying classification exercises, start with the [Iris decision tree](https://github.com/Mukilan029/GoogleColab/blob/main/Iris%20DT%20Classifier.ipynb). The code and datasets for each project are maintained separately.
+
+## Compare two classifiers locally
+
+[compare_iris.py](compare_iris.py) runs a decision tree and a five-neighbour classifier on the same five folds of the Iris dataset. Each flower appears in the test set once. The scaler learns from the training rows in each fold.
+
+```sh
+python -m pip install scikit-learn
+python compare_iris.py
+python -m unittest test_compare
+```
+
+Read each confusion matrix across a row. The diagonal counts correct predictions. Compare the two off-diagonal counts for versicolor and virginica to see which direction the mistakes go.
